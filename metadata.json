@@ -1,0 +1,6 @@
+{
+  "name": "Klinik Pratama",
+  "description": "Website portal interaktif untuk Klinik Pratama yang menyediakan informasi layanan medis, tim dokter spesialis, artikel wawasan kesehatan, pendaftaran janji temu pasien, dan portal pasien.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
